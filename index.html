@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+        <a class="navbar-brand">
+            CV
+        </a>
+        <div class="navbar-collapse">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Profile</a>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#skills&Hobbies">Skill & Hobi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">Project</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Kontak</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <img src="assets/profile.jpg" alt="Profile" class="profile-img mb-5">
+        <h1 class="display-4 fw-bold">
+            Perkenalkan, Saya 
+            <span class="name">Muhammad Shidiq</span>
+        </h1>
+        <p class="lead mx-auto hero-desc">
+            "Menjadi pribadi yang baik, terus bertumbuh, mampu mewujudkan impian melalui kemampuan dan dedikasi,
+             serta mencapai kesuksesan yang memberikan dampak positif bagi diri sendiri, keluarga,
+             maupun masyarakat."
+        </p>
+        <div class="mt-4">
+            <a href="#about"
+                class="btn btn-neon me-2">
+                Tentang Saya
+            </a>
+            <a href="#contact"
+                class="btn btn-outline-light">
+                Hubungi Saya
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="py-1">
+    <div class="container"> 
+        <div class="card shadow-lg border-0 p-4">
+            <p class="text-justify mb-4">
+                Saya merupakan seorang Fresh Graduate dari SMK jurusan Rekayasa Perangkat Lunak (RPL). Selama menempuh pendidikan, saya telah mempelajari berbagai dasar pemrograman, pengembangan website, manajemen basis data, serta penerapan teknologi untuk menyelesaikan berbagai permasalahan secara efektif.
+            </p>
+            <p class="text-justify mb-4">
+                Saya juga memiliki pengalaman magang sebagai Full Stack Developer, di mana saya terlibat dalam proses pengembangan sistem pengelolaan data mulai dari perancangan antarmuka (frontend), pengembangan logika aplikasi (backend), hingga pengelolaan database. Pengalaman tersebut membantu saya memahami alur pengembangan sistem secara menyeluruh, meningkatkan kemampuan berpikir, mendapatkan pengalaman baru, meningkatkan skill komunikasi, serta pemecahan masalah dalam lingkungan kerja secara profesional.
+            </p>
+            <p class="text-justify mb-4">
+                Di luar aktivitas akademik, saya memiliki beberapa hobi seperti pemrograman, memasak, explorasi, olahraga, menggambar, serta mengembangkan berbagai hal untuk meningkatkan kemampuan dan pengalaman. Saya percaya bahwa setiap pengalaman dan tantangan merupakan kesempatan untuk terus belajar dan berkembang.
+            </p>
+            <p class="text-justify mb-0">
+                Saat ini, saya terus meningkatkan keahlian dan hobi serta mengembangkan kemampuan profesional yang dapat mendukung karier di masa depan. Dengan dedikasi, kerja keras, dan kemauan untuk terus belajar, saya berkomitmen untuk mewujudkan cita-cita dan impian saya dimasa mendatang menjadi seorang profesional yang kompeten, inovatif, serta mampu memberikan kontribusi positif kepada diri sendiri, keluarga, dan masyarakat.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="skills&Hobbies" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5">
+            Skill & Hobi
+        </h2>
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+
+            <button class="btn-neon"
+                onclick="openModal('hardskills')">
+                Hard Skills
+            </button>
+
+            <button class="btn-neon"
+                onclick="openModal('softskills')">
+                Soft Skills
+            </button>
+
+            <button class="btn-neon"
+                onclick="openModal('hobby')">
+                Hobby
+            </button>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-2">
+            Project :
+        </h2>
+        <h1 class="text-center mb-5">
+            Beberapa project dan aktifitas yang pernah saya kerjakan
+        </h1>
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5>
+                            Sistem Inventaris
+                        </h5>
+                        <p>
+                            Aplikasi pengelolaan inventaris
+                            berbasis PHP dan MySQL.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5>
+                            Website Top Up Game
+                        </h5>
+                        <p>
+                            Website transaksi digital
+                            dengan integrasi API.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow">
+                    <div class="card-body">
+                        <h5>
+                            Dashboard Monitoring
+                        </h5>
+                        <p>
+                            Dashboard data realtime
+                            menggunakan Chart.js.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="py-5 bg-dark text-white">
+    <div class="container text-center">
+        <h2>
+            Kontak
+        </h2>
+        <p>
+            Email: emailanda@gmail.com
+        </p>
+        <p>
+            WhatsApp: 08xxxxxxxxxx
+        </p>
+        <button class="btn btn-info"
+            onclick="showMessage()">
+            Kirim Pesan
+        </button>
+    </div>
+</section>
+<footer class="text-center p-3">
+    © 2026 Personal Profile
+</footer>
+<script src="js/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<div id="overlay" class="overlay">
+    <div class="custom-modal">
+        <button class="close-btn"
+            onclick="closeModal()">
+            ✕
+        </button>
+        <h2 id="modalTitle"></h2>
+        <div id="modalContent"></div>
+    </div>
+</div>
+<div id="detailOverlay" class="overlay">
+    <div class="custom-modal detail-modal">
+        <button class="close-btn"
+            onclick="closeDetailModal()">
+            ✕
+        </button>
+        <h2 id="detailTitle"></h2>
+        <p id="detailDescription"></p>
+    </div>
+</div>
+</div>
+</body>
+</html>
